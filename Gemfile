@@ -47,10 +47,14 @@ group :development, :test do
 
   # Omakase Ruby styling [https://github.com/rails/rubocop-rails-omakase/]
   gem "rubocop-rails-omakase", require: false
+  
+  gem "rspec-rails", "~> 8.0"
+  gem "factory_bot_rails", "~> 6.5"
 end
 
-gem "rspec-rails", "~> 8.0"
-gem "factory_bot_rails", "~> 6.5"
 gem "devise", "~> 5.0"
+gem "devise-jwt"
 gem "pundit", "~> 2.5"
 gem "pagy", "~> 43.2"
+
+gem "rswag"
