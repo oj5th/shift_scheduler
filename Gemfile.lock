@@ -223,8 +223,9 @@ GEM
       racc (~> 1.4)
     orm_adapter (0.5.0)
     ostruct (0.6.3)
-    pagy (43.2.9)
+    pagy (43.3.1)
       json
+      uri
       yaml
     parallel (1.27.0)
     parser (3.3.10.1)
@@ -442,7 +443,7 @@ DEPENDENCIES
   factory_bot_rails (~> 6.5)
   image_processing (~> 1.2)
   kamal
-  pagy (~> 43.2)
+  pagy (~> 43.3)
   puma (>= 5.0)
   pundit (~> 2.5)
   rails (~> 8.1.2)
