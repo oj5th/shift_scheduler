@@ -55,6 +55,6 @@ end
 gem "devise", "~> 5.0"
 gem "devise-jwt"
 gem "pundit", "~> 2.5"
-gem "pagy", "~> 43.2"
+gem "pagy", "~> 43.4"
 
 gem "rswag"
